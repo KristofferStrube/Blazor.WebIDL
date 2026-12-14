@@ -56,7 +56,7 @@ public abstract class ErrorHandlingJSInterop
             jSError?.InnerException = exception;
             return jSError;
         }
-        catch (JsonException)
+        catch (Exception)
         {
             return null;
         }
